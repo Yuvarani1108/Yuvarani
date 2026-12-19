@@ -6,7 +6,7 @@ int main()
     int b = 20;
     int c = a - b;
     
-    printf("Adding two numbers :%d",c);
+    printf("Subtraction two numbers :%d",c);
     
     return 0;
 }
