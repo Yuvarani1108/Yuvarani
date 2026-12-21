@@ -1,0 +1,7 @@
+#include <stdio.h>
+int main(){
+    int savings_amount = 2500, wallet = 1500;
+    int a_money = savings_amount + wallet;
+    printf("Available money %d",a_money);
+    return 0;
+}
