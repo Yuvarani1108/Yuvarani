@@ -2,17 +2,14 @@
 
 int main()
 {
-    int Number1;
-    int Number2;
+    int value;
+    scanf("%d",&value);
     
-
-    scanf("%d %d", &Number1, &Number2);
-    
-    if(Number1 == Number2){
-        printf("Number1 and Number2 are equal");
+    if(value %2 == 0){
+        printf("%d is an even integer",value);
     }
     else{
-        printf("Number1 and Number2 are not equal");
+        printf("%d is an odd integer",value);
     }
     
     return 0;
