@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main(){
+    
+    int i = 1;
+    int product = 1;
+    int number ;
+    printf("current number: ");
+    scanf("%d",&number);
+    
+    while(i <= number){
+        product = product * i;
+        i++;
+       
+    }   printf("current product: %d",product);
+    
+
+    return 0;
+}
